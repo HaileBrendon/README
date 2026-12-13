@@ -10,9 +10,9 @@ Hello! My name is Haile Brendon and I am Junior Java Developer. I am from the Un
 💬 If you have any feedback or would like to collaborate, please feel free reach out!
 
 ## My Portfolio
-- [Travel application](https://github.com/HaileB65/VacationFinderApp)
-- [Music application](https://github.com/HaileB65/Record_Room)
-- [Finance application](https://github.com/HaileB65/MyBudgetApp)
+- [Travel App](https://github.com/HaileB65/VacationFinderApp)
+- [Music App](https://github.com/HaileB65/Record_Room)
+- [Finance App](https://github.com/HaileB65/MyBudgetApp)
 
 ## 🔭 I'm currently working on
 
